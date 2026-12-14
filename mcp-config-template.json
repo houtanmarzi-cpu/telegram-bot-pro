@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "telegram-bot-pro": {
+      "command": "telegram-bot-pro-mcp",
+      "env": { "TELEGRAM_BOT_TOKEN": "<from secure store, never commit>" }
+    }
+  }
+}

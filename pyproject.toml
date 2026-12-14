@@ -1,0 +1,22 @@
+# Copyright (c) 2026 Houtan Marzi. All Rights Reserved.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-bot-pro"
+version = "1.1.0"
+description = "Safe, zero-dependency Telegram Bot API client, CLI and MCP server / کلاینت امن تلگرام"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "All Rights Reserved"}
+authors = [{name = "Houtan Marzi"}]
+keywords = ["telegram", "bot-api", "mcp", "automation"]
+dependencies = []
+
+[project.scripts]
+telegram-bot-pro = "telegram_bot_pro.cli:main"
+telegram-bot-pro-mcp = "telegram_bot_pro.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
