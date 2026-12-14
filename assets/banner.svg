@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#123a6d"/><stop offset="1" stop-color="#229ED9"/>
+</linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#g)"/>
+<circle cx="1050" cy="40" r="180" fill="#ffffff" opacity=".07"/>
+<circle cx="90" cy="300" r="140" fill="#ffffff" opacity=".06"/>
+<g transform="translate(90,80)"><circle cx="80" cy="80" r="78" fill="#229ED9"/>
+<path d="M38 82 L128 42 L104 122 L82 98 L62 116 L66 92 Z" fill="#fff"/></g>
+<text x="300" y="140" font-family="Segoe UI,Arial" font-size="64" font-weight="800" fill="#fff">telegram-bot-pro</text>
+<text x="303" y="192" font-family="Segoe UI,Arial" font-size="27" fill="#cfe9f7">Safe Telegram Bot API client · CLI · MCP server</text>
+<text x="303" y="232" font-family="Segoe UI,Arial" font-size="24" fill="#9fd3ef">Zero dependencies · Dry-run by default · EN / فارسی</text>
+</svg>
